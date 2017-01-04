@@ -1,4 +1,4 @@
-https://godoc.org/github.com/ponzu-cms/ponzu/system/api
+[![](https://img.shields.io/badge/godoc-reference-blue.svg?style=flat-square)](https://godoc.org/github.com/ponzu-cms/ponzu/system/api)
 
 ### Endpoints
 #### Get Contents by Type (multiple items)
