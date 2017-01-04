@@ -7,17 +7,17 @@ There are several functions in the `editor` package to create a form and fields 
 
 ### Content
 Proper content files in the `/content` directory either created manually or by running the `generate` command (see [generate](https://github.com/ponzu-cms/ponzu/wiki/CLI#generate-or-g-gen)) will be displayed in the CMS for admins to create or edit. Content is the core of Ponzu, and you can do a lot with your content types. Content types are very extensible with the interfaces provided by Ponzu packages. Here is an incomplete list of these interfaces to get you started:
-- api.Externalable [docs](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Externalable)
+- [api.Externalable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Externalable)
  - Allow external clients to send content of the implementer's type
-- api.Trustable [docs](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Trustable)
+- [api.Trustable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Trustable)
  - Automatically approve content submitted from an external client
-- item.Pushable [docs](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Pushable)
+- [item.Pushable](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Pushable)
  - State which referenced resources should be pushed via HTTP/2 Server Push (if it's available) 
-- item.Hookable [docs](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Hookable)
+- [item.Hookable](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Hookable)
  - Hook into different lifecycles of content - before and after: save, delete, approve, reject
-- editor.Mergeable [docs](https://godoc.org/github.com/ponzu-cms/ponzu/system/management/editor#Mergeable)
+- [editor.Mergeable](https://godoc.org/github.com/ponzu-cms/ponzu/system/management/editor#Mergeable)
  - Merge pending externally sent content into the public set
-- editor.Editable [docs](https://godoc.org/github.com/ponzu-cms/ponzu/system/management/editor#Editable)
+- [editor.Editable](https://godoc.org/github.com/ponzu-cms/ponzu/system/management/editor#Editable)
  - State the layout / UI of a content type to be created or edited by admins in the CMS
 
 ### Admins
