@@ -1,5 +1,3 @@
-## Quickstart
-
 1. Requires Go 1.8+
 2. `$ go get github.com/ponzu-cms/ponzu/…`
 3. `$ ponzu new github.com/nilslice/reviews`
