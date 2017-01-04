@@ -1,0 +1,9 @@
+[![](https://img.shields.io/badge/godoc-reference-blue.svg?style=flat-square)](https://godoc.org/github.com/ponzu-cms/ponzu/system/addon)
+
+In Ponzu, an "addon" is much like a "plugin" in other CMS / frameworks. The reason for having addons is so that developers who are using Ponzu can have a reliable place to put code that extends the functionality of Ponzu. Since Ponzu has it's own build step, it is important to have a specific directory for addon code, so it gets vendored into the project just like other dependencies. 
+
+Place all "addon" code into the `/addons` directory within the root directory of your Ponzu project. The addons should follow the directory structure of code inside the vendor directory, in the same format you import a package. For example, see the `reference` package (`/addons/github.com/ponzu-cms/addons/reference`). 
+
+### Addons API
+
+Ponzu's `addon` [package](https://godoc.org/github.com/ponzu-cms/ponzu/system/addon) provides an API to get content from the system as a third-party component. This way you avoid illegal import cycles and other issues you may face when trying to use internal Ponzu packages such as `db` or `item`.
