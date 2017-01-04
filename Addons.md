@@ -7,3 +7,7 @@ Place all "addon" code into the `/addons` directory within the root directory of
 ### Addons API
 
 Ponzu's `addon` [package](https://godoc.org/github.com/ponzu-cms/ponzu/system/addon) provides an API to get content from the system as a third-party component. This way you avoid illegal import cycles and other issues you may face when trying to use internal Ponzu packages such as `db` or `item`.
+
+### Official Addons
+See the repository of addons created by Ponzu contributors or submitted by the community here: https://github.com/ponzu-cms/addons
+ 
