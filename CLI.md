@@ -14,6 +14,7 @@ Use the CLI to create and manage Ponzu projects, similar to the Rails CLI.
 ### generate (or g, gen) 
   - generates content files and some boilerplate code to make an editor for the struct, and embed the required types in your struct to take full advantage of Ponzu’s system.
   - `$ ponzu gen review title:”string” author:”string” rating:”float64” body:”string” website_url:”string” item:”[]string” photos:”[]string”`
+    - created 'content/review.go'
     - The key:value pairs supplied after the name ‘review’ are converted into the Review struct fields and the type for each field, as well as a `json` tag with an auto-generated name.
 
 ### build
