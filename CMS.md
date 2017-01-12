@@ -25,6 +25,7 @@ Manage the administrators of your Ponzu CMS - add and delete admins to enable mu
 
 ### Configuration 
 Change the settings, update the domain name, invalidate cache, etc.
+
 [![](https://img.shields.io/badge/godoc-reference-blue.svg?style=flat-square)](https://godoc.org/github.com/ponzu-cms/ponzu/system/admin/config) 
 
 **Note:** The configuration itself implements editor.Editable, so use it as an example if you are creating an addon or interested in creating more custom content types. 
