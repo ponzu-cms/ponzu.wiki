@@ -4,7 +4,7 @@ In Ponzu, an "addon" is much like a "plugin" in other CMS / frameworks. The reas
 
 Place all "addon" code into the `/addons` directory within the root directory of your Ponzu project. The addons should follow the directory structure of code inside the vendor directory, in the same format you import a package. For example, see the `reference` package (`/addons/github.com/ponzu-cms/addons/reference`). 
 
-**Note:** ALL addon code must be placed in the `/addons` directory, since a step in building your Ponzu project (run by `$ ponzu build`) copies and merges the contents of this folder into the internal `vendor` directory at the path level where your program is built. 
+**Note:** ALL addon code must be placed in the `/addons` directory, since a step in building your Ponzu project (during `$ ponzu build`) copies and merges the contents of this folder into the internal `vendor` directory at the path level where your program is built. 
 
 ### Addons API
 
