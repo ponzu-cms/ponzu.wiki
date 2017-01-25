@@ -7,7 +7,7 @@ Want to jump in right away? Try the [Quickstart](https://github.com/ponzu-cms/po
 
 1. [CLI](https://github.com/ponzu-cms/ponzu/wiki/CLI)
 2. [CMS](https://github.com/ponzu-cms/ponzu/wiki/CMS)
-3. [Items](https://github.com/ponzu-cms/ponzu/wiki/Items)
+3. [Content](https://github.com/ponzu-cms/ponzu/wiki/Content)
 4. [API](https://github.com/ponzu-cms/ponzu/wiki/API)
 5. [Database](https://github.com/ponzu-cms/ponzu/wiki/Database)
 6. [Addons](https://github.com/ponzu-cms/ponzu/wiki/Addons)
