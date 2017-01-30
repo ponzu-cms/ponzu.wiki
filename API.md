@@ -21,5 +21,17 @@
  - `/api/content/external?type=<Type>`
  - Type must implement `api.Externalable` interface
  - Must be a `POST` request
+ - Returns `JSON` response containing the ID of the item in the database (if approved), the status ("public" or "pending"), and the type (`<Type>`):
+```javascript
+{
+  "data": [
+    {
+        "id": "6", // will be omitted if status is pending
+        "type": "Review",
+        "status": "public"
+    }
+  ]
+}
+```
 
-All API endpoints are CORS-enabled and API requests are recorded by your system to generate graphs of total requests and unique client requests within the Admin dashboard.
+All API endpoints are CORS-enabled (can be disabled in configuration at run-time) and API requests are recorded by your system to generate graphs of total requests and unique client requests within the Admin dashboard.
