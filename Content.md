@@ -54,14 +54,14 @@ Identifiable is implemented by Item by default.
 ### [editor.Editable](https://godoc.org/github.com/ponzu-cms/ponzu/management/editor#Editable)
 Editable determines what `[]bytes` are rendered inside the editor page. Use Edtiable on anything inside your CMS that you want to provide configuration, editable fields, or any HTML/markup to display to an end-user.
 
-## [editor.Mergeable](https://godoc.org/github.com/ponzu-cms/ponzu/management/editor#Mergeable)
+### [editor.Mergeable](https://godoc.org/github.com/ponzu-cms/ponzu/management/editor#Mergeable)
 Mergable enables a CMS end-user to merge the "Pending" content from an outside source into the "Public" section, and thus making it visible via the public content API. It also allows the end-user to reject content. "Approve" and "Reject" buttons will be visible on a the edit page for content submitted.
 
 
 ## API Interfaces
 
-## [api.Externalable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Externalable)
+### [api.Externalable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Externalable)
 Externalable enables 3rd-party clients (outside the CMS) to send content via a `multipart/form-data` encoded `POST` request to a specific endpoint: `/api/content/external?type=<Type>`. When `api.Externalble` is implemented, content will be saved from the request in a "Pending" section which will is visible only within the CMS. 
 
-## [api.Trustable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Trustable)
+### [api.Trustable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Trustable)
 Trustable provides a way for submitted content (via `api.Externalable`) to bypass the `editor.Mergeable` step in which CMS end-users must manually click the "Approve" button in order for content to be put in the "Public" section and access via the content API endpoints. `api.Trustable` has a single method: `AutoApprove` which will automatically approve content, bypassing the "Pending" section altogether.
