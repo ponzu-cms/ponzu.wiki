@@ -33,6 +33,10 @@ Pushable, if supported by the client, can tell a handler which resources it woul
 The `Push` method, the only method in Pushable, must return a `[]string` containing the `json` field tags of the referenced items within the type. See examples here: https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Pushable
 
 
+### [item.Omittable](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Omittable)
+Omittable tells a content API handler to keep certain fields from being exposed through the JSON response. It's single method, `Omit` takes no arguments and returns a `[]string` which must be made up of the JSON struct tags for the type containing fields to be omitted.
+
+
 ### [item.Sluggable](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Sluggable)
 Sluggable makes a struct locatable by URL with it's own path. As an Item implementing Sluggable, slugs may overlap. If this is an issue, make your content struct (or one which embeds Item) implement Sluggable and it will override the slug created by Item's `SetSlug` method with your own.
 It is not recommended to override `SetSlug`, but rather the `String` method on your content struct, which will have a similar, more predictable effect.
