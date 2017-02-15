@@ -2,11 +2,11 @@
 
 Nearly everything you work on inside Ponzu is inside content files on the content types you create. 
 
-All content managed by the CMS and exposed via the API is considered an "item", and thus should embed the `Item` type. There are many benefits to this, such as becoming automatically sortable by time, and being given default methods that are useful inside and out of the CMS. All content types that are created by the `generate` command via Ponzu CLI will embed Item. 
+All content managed by the CMS and exposed via the API is considered an "item", and thus should embed the `system/item.Item` type. There are many benefits to this, such as becoming automatically sortable by time, and being given default methods that are useful inside and out of the CMS. All content types that are created by the `generate` command via Ponzu CLI will embed Item. 
 
 The `item` package has a number of useful interfaces, which make it simple to add functionality to all content types and other types that embed Item. 
 
-The `editor` package has the Editable interface, which allows types to create an editor for their fields within the CMS. Additionally, there is a helper function `edior.Form` which simplifies defining the editor's input layout and input types using `editor.Input` and various other functions to make HTML input elements like Select, Checkbox, Richtext, Textarea and more.
+The `editor` package has the Editable interface, which allows types to create an editor for their fields within the CMS. Additionally, there is a helper function `editor.Form` which simplifies defining the editor's input layout and input types using `editor.Input` and various other functions to make HTML input elements like Select, Checkbox, Richtext, Textarea and more.
 
 The `api` package has interfaces including `api.Externalable` and `api.Mergeable` which make it trivial to accept and approve or reject content submitted from 3rd parties (POST from HTML forms, mobile clients, etc).
 
