@@ -9,8 +9,9 @@ Want to jump in right away? Try the [Quickstart](https://github.com/ponzu-cms/po
 2. [CMS](https://github.com/ponzu-cms/ponzu/wiki/CMS)
 3. [Content](https://github.com/ponzu-cms/ponzu/wiki/Content)
 4. [API](https://github.com/ponzu-cms/ponzu/wiki/API)
-5. [Database](https://github.com/ponzu-cms/ponzu/wiki/Database)
-6. [Addons](https://github.com/ponzu-cms/ponzu/wiki/Addons)
+5. [API](https://github.com/ponzu-cms/ponzu/wiki/Backups)
+6. [Database](https://github.com/ponzu-cms/ponzu/wiki/Database)
+7. [Addons](https://github.com/ponzu-cms/ponzu/wiki/Addons)
 
 ### Need help? Get in touch
 - Reach out on Twitter [@ponzu_cms](https://twitter.com/ponzu_cms)
