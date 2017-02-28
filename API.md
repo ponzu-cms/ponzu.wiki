@@ -14,7 +14,7 @@
  - Must be a `GET` request
 
 #### Get Content by Slug (single item)
- - `/api/content?slug=<Slug>`
+ - `/api/content?type=<Type>&slug=<Slug>`
  - Must be a `GET` request
 
 #### New Content (single item)
