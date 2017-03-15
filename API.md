@@ -18,9 +18,9 @@
  - Must be a `GET` request
 
 #### New Content (single item)
- - `/api/content/external?type=<Type>`
- - Type must implement `api.Externalable` interface
- - Must be a `POST` request
+ - `/api/content/create?type=<Type>`
+ - Type must implement `api.Createable` interface
+ - Must be a multipart/form-data encoded `POST` request
  - Returns `JSON` response containing the ID of the item in the database (if approved), the status ("public" or "pending"), and the type (`<Type>`):
 ```javascript
 {
@@ -29,6 +29,40 @@
         "id": "6", // will be omitted if status is pending
         "type": "Review",
         "status": "public"
+    }
+  ]
+}
+```
+
+#### Update Content (single item)
+ - `/api/content/update?type=<Type>&id=<id>`
+ - Type must implement `api.Updateable` interface
+ - Must be a multipart/form-data encoded `POST` request
+ - Returns `JSON` response containing the ID of the item in the database (if approved), the status ("public"), and the type (`<Type>`):
+```javascript
+{
+  "data": [
+    {
+        "id": "6",
+        "type": "Review",
+        "status": "public"
+    }
+  ]
+}
+```
+
+#### Delete Content (single item)
+ - `/api/content/delete?type=<Type>&id=<id>`
+ - Type must implement `api.Deleteable` interface
+ - Must be a multipart/form-data encoded `POST` request
+ - Returns `JSON` response containing the ID of the item in the database (if approved), the status ("deleted"), and the type (`<Type>`):
+```javascript
+{
+  "data": [
+    {
+        "id": "6",
+        "type": "Review",
+        "status": "deleted"
     }
   ]
 }
