@@ -18,7 +18,7 @@ Sortable enables items to be sorted by time, as per the sort.Interface interface
 
 ### [item.Hookable](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Hookable)
 Hookable rovides lifecycle hooks into the http handlers which manage Save, Delete, Approve, and Reject routines 
-All methods in its set take an `http.ResponseWriter, *http.Request` and return an `error`: `BeforeAccept`, `AfterAccept`, `BeforeApprove`, `AfterApprove`, `BeforeReject`, `AfterReject`, `BeforeSave`, `AfterSave`, `BeforeDelete`, `AfterDelete`
+All methods in its set take an `http.ResponseWriter, *http.Request` and return an `error`: `BeforeAPICreate`, `AfterAPICreate`, `BeforeApprove`, `AfterApprove`, `BeforeReject`, `AfterReject`, `BeforeSave`, `AfterSave`, `BeforeDelete`, `AfterDelete`, `BeforeAPIDelete`, `AfterAPIDelete`, `BeforeAPIUpdate`, `AfterAPIUpdate`
 Hookable is implemented by Item by default as no-ops which are expected to be overridden. 
 
 Note: returning an error from any of these `Hookable` methods will end the request, causing it to halt immediately after the hook. For example, returning an `error` from `BeforeDelete` will result in the content being kept in the database. The same logic applies to all of these interface methods that return an error - the error defines the behavior.
