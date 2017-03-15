@@ -19,7 +19,7 @@
 
 #### New Content (single item)
  - `/api/content/create?type=<Type>`
- - Type must implement `api.Createable` interface
+ - Type must implement [`api.Createable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Createable) interface
  - Must be a multipart/form-data encoded `POST` request
  - Returns `JSON` response containing the ID of the item in the database (if approved), the status ("public" or "pending"), and the type (`<Type>`):
 ```javascript
@@ -36,7 +36,7 @@
 
 #### Update Content (single item)
  - `/api/content/update?type=<Type>&id=<id>`
- - Type must implement `api.Updateable` interface
+ - Type must implement [`api.Updateable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Updateable) interface
  - Must be a multipart/form-data encoded `POST` request
  - Returns `JSON` response containing the ID of the item in the database (if approved), the status ("public"), and the type (`<Type>`):
 ```javascript
@@ -53,7 +53,7 @@
 
 #### Delete Content (single item)
  - `/api/content/delete?type=<Type>&id=<id>`
- - Type must implement `api.Deleteable` interface
+ - Type must implement [`api.Deleteable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Deleteable) interface
  - Must be a multipart/form-data encoded `POST` request
  - Returns `JSON` response containing the ID of the item in the database (if approved), the status ("deleted"), and the type (`<Type>`):
 ```javascript
