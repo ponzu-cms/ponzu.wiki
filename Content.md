@@ -25,7 +25,7 @@ Note: returning an error from any of these `Hookable` methods will end the reque
 
 ### [item.Hideable](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Hideable)
 Hideable tells an API handler that data of this type shouldn’t be exposed outside the system. Hideable types cannot be used as references (relations in Content types).
-The `Hide` method, the only method in Hideable, takes an `http.ResponseWriter, *http.Request` and returns an `error`. A special string constant in the `items` package, `AllowHiddenItem` can be returned as the error from Hide to instruct handlers to show hidden content in specific cases.
+The `Hide` method, the only method in Hideable, takes an `http.ResponseWriter, *http.Request` and returns an `error`. A special error in the `items` package, `ErrAllowHiddenItem` can be returned as the error from Hide to instruct handlers to show hidden content in specific cases.
 
 
 ### [item.Pushable](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Pushable)
