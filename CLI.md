@@ -13,9 +13,24 @@ Use the CLI to create and manage Ponzu projects, similar to the Rails CLI.
 
 ### generate (or g, gen) 
   - generates boilerplate code for various Ponzu components, such as `content`.
-  - `$ ponzu gen content review title:”string” author:”string” rating:”float64” body:”string” website_url:”string” item:”[]string” photos:”[]string”`
+  - `$ ponzu gen content review title:"string" author:"string" rating:"float64" body:"string" website_url:"string" item:"[]string" photos:"[]string"`
     - created 'content/review.go'
-    - The key:value pairs supplied after the name ‘review’ are converted into the Review struct fields and the type for each field, as well as a `json` tag with an auto-generated name.
+    - the key:value pairs supplied after the name ‘review’ are converted into the Review struct fields and the type for each field, as well as a `json` tag with an auto-generated name.
+
+**Input View Specifiers** _(optional)_
+  - a third, optional parameter to the key:value pairs (such as `body:"string":richtext`) can be added to specify the input view. The available view specifiers, and their generated view functions are:
+
+| CLI parameter | Generates |
+|---------------|-----------| 
+| checkbox | `editor.Checkbox()` |
+| custom | generates a pre-styled empty div to fill with HTML |
+| file | `editor.File()` |
+| hidden | `editor.Input()` + uses type=hidden |
+| input, text | `editor.Input()` |
+| richtext | `editor.Richtext()` |
+| select | `editor.Select()` |
+| textarea | `editor.Textarea()` |
+| tags | `editor.Tags()` |
 
 ### build
   - runs the build step for Ponzu projects. This copies files into their required locations and compiles your code.
