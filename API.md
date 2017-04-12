@@ -68,6 +68,16 @@
 }
 ```
 
+#### Search Content
+(full-text search courtesy of [Bleve](http://blevesearch.com))
+ - `/api/search?type=<Type>&q=<Query String>`
+ - `<Type>` must implement [db.Searchable](https://godoc.org/github.com/ponzu-cms/ponzu/system/db#Searchable)
+ - Search is currently limited to single <Type> per request
+ - Query String doucmentation here: [Bleve Docs - Query String](http://www.blevesearch.com/docs/Query-String-Query/)
+ - Must be a `GET` request
+ - Search results are formatted exactly the same as standard Content API calls, so you don't need to change your client data model  
+ - Search handler will respect other interface implementations on your content, including [`item.Hideable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Hideable), [`item.Omittable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Omittable), and [`item.Pushable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Pushable)
+
 All API endpoints are CORS-enabled (can be disabled in configuration at run-time) and API requests are recorded by your system to generate graphs of total requests and unique client requests within the Admin dashboard.
 
 ### Helpful links
