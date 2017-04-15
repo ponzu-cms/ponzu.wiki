@@ -5,7 +5,7 @@ Ponzu is distributed as a [docker image](https://hub.docker.com/r/ponzu/ponzu/),
 ### The following are convenient commands during development of Ponzu core.
 
 #### Build the docker image. Run from the root of the project.
-```bashputting this together
+```bash
 # from the root of ponzu:
 docker build -t ponzu-dev
 ```
