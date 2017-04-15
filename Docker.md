@@ -18,3 +18,5 @@ ponzu version # will output the ponzu version
 # make an edit on your local and rebuild
 go install ./...
 ```
+
+Special thanks to @krismeister for contributing this!
