@@ -18,6 +18,6 @@ Want to jump in right away? Try the [Quickstart](https://github.com/ponzu-cms/po
 7. [Addons](https://github.com/ponzu-cms/ponzu/wiki/Addons)
 
 ### Need help? Get in touch
-- Chat [![#ponzu on Slack](https://img.shields.io/badge/slack-%23ponzu-blue.svg?colorB=aa00dd)](https://gophers.slack.com/messages/C3TBV356D)
-- Reach out on Twitter [@ponzu_cms](https://twitter.com/ponzu_cms)
+- Chat: [#ponzu on Slack](https://gophers.slack.com/messages/C3TBV356D)
+- Reach out on Twitter: [@ponzu_cms](https://twitter.com/ponzu_cms)
 - File an [issue](https://github.com/ponzu-cms/ponzu/issues)
