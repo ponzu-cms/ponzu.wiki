@@ -1,3 +1,8 @@
+Get help and support on [Slack](https://gophers.slack.com/messages/C3TBV356D)
+
+[![#ponzu on Slack](https://img.shields.io/badge/slack-%23ponzu-blue.svg?colorB=aa00dd)](https://gophers.slack.com/messages/C3TBV356D)
+##
+
 [![](https://img.shields.io/badge/godoc-reference-blue.svg?style=flat-square)](https://godoc.org/github.com/ponzu-cms/ponzu/system/addon)
 
 In Ponzu, an "addon" is much like a "plugin" in other CMS / frameworks. The reason for having addons is so that developers who are using Ponzu can have a reliable place to put code that extends the functionality of Ponzu. Since Ponzu has it's own build step, it is important to have a specific directory for addon code, so it gets vendored into the project just like other dependencies. 
