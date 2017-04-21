@@ -1,13 +1,13 @@
 ### Editor
 All types that implement the [editor.Editable](https://godoc.org/github.com/ponzu-cms/ponzu/management/editor#Editable) interface can be edited from within the CMS. The only method in the interface is `MarshalEditor() ([]byte, error)`, which details how a type should be presented for editing. The MarshalEditor method is written automatically when users run the `generate` command using the CLI.
 
-Types that implement the [editor.Mergeable](https://godoc.org/github.com/ponzu-cms/ponzu/management/editor#Mergeable) interface will have an additional set of buttons / controls on their editor view. These are to provide Admins with the ability to merge a "Pending" item (an `api.Externalable` item, that was created via an [API](https://github.com/ponzu-cms/ponzu/wiki/) request), into the "Public" set.
+Types that implement the [editor.Mergeable](https://godoc.org/github.com/ponzu-cms/ponzu/management/editor#Mergeable) interface will have an additional set of buttons / controls on their editor view. These are to provide Admins with the ability to merge a "Pending" item (an `api.Createable` item, that was created via an [API](https://github.com/ponzu-cms/ponzu/wiki/) request), into the "Public" set.
 
 There are several functions in the `editor` package to create a form and fields to create or edit content. See the full list and examples here: https://godoc.org/github.com/ponzu-cms/ponzu/management/editor
 
 ### Content
 Proper content files in the `/content` directory either created manually or by running the `generate` [command](https://github.com/ponzu-cms/ponzu/wiki/CLI#generate-or-g-gen) will be displayed in the CMS for admins to create or edit. Content is the core of Ponzu, and you can do a lot with your content types. Content types are very extensible with the interfaces provided by Ponzu packages. Here is an incomplete list of these interfaces to get you started:
-- [api.Externalable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Externalable)
+- [api.Createable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Createable)
  - Allow external clients to send content of the implementer's type
 - [api.Trustable](https://godoc.org/github.com/ponzu-cms/ponzu/system/api#Trustable)
  - Automatically approve content submitted from an external client
