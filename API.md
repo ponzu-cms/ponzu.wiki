@@ -72,6 +72,8 @@
 (full-text search courtesy of [Bleve](http://blevesearch.com))
  - `/api/search?type=<Type>&q=<Query String>`
  - `<Type>` must implement [db.Searchable](https://godoc.org/github.com/ponzu-cms/ponzu/system/db#Searchable)
+   - `SearchMapping()` is implemented with default mapping (ideal for 99% of use cases) 
+   - To enable search, add a `IndexContent() bool` method to your content type and return `true` (default implementation returns false) 
  - Search is currently limited to single <Type> per request
  - Query String doucmentation here: [Bleve Docs - Query String](http://www.blevesearch.com/docs/Query-String-Query/)
  - Must be a `GET` request
