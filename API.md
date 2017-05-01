@@ -1,5 +1,6 @@
 [![](https://img.shields.io/badge/godoc-reference-blue.svg?style=flat-square)](https://godoc.org/github.com/ponzu-cms/ponzu/system/api)
 
+## Content API
 ### Endpoints
 #### Get Contents by Type (multiple items)
  - `/api/contents?type=<Type>`
@@ -68,6 +69,9 @@
 }
 ```
 
+---
+## Search API
+### Endpoints
 #### Search Content
 (full-text search courtesy of [Bleve](http://blevesearch.com))
  - `/api/search?type=<Type>&q=<Query String>`
@@ -79,6 +83,13 @@
  - Must be a `GET` request
  - Search results are formatted exactly the same as standard Content API calls, so you don't need to change your client data model  
  - Search handler will respect other interface implementations on your content, including [`item.Hideable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Hideable), [`item.Omittable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Omittable), and [`item.Pushable`](https://godoc.org/github.com/ponzu-cms/ponzu/system/item#Pushable)
+---
+## File Metadata API
+### Endpoints
+#### Get File by Slug (single item)
+ - `/api/uploads?slug=<Slug>`
+ - Must be a `GET` request
+---
 
 All API endpoints are CORS-enabled (can be disabled in configuration at run-time) and API requests are recorded by your system to generate graphs of total requests and unique client requests within the Admin dashboard.
 
