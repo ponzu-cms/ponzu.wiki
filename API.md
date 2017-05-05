@@ -27,7 +27,7 @@
 {
   "data": [
     {
-        "id": "6", // will be omitted if status is pending
+        "id": 6, // will be omitted if status is pending
         "type": "Review",
         "status": "public"
     }
@@ -44,7 +44,7 @@
 {
   "data": [
     {
-        "id": "6",
+        "id": 6,
         "type": "Review",
         "status": "public"
     }
@@ -61,7 +61,7 @@
 {
   "data": [
     {
-        "id": "6",
+        "id": 6,
         "type": "Review",
         "status": "deleted"
     }
